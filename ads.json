@@ -1,0 +1,19 @@
+{
+  "ads": [
+    {
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/username/ad-network/main/ads/image1.jpg",
+      "title": "Promo Diskon 50%"
+    },
+    {
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/username/ad-network/main/ads/promo1.png",
+      "title": "Cek Produk Baru!"
+    },
+    {
+      "type": "video",
+      "url": "https://raw.githubusercontent.com/username/ad-network/main/ads/video1.mp4",
+      "title": "Video Iklan 15 Detik"
+    }
+  ]
+}
